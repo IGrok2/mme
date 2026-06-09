@@ -71,3 +71,7 @@ app.py             # графический интерфейс PyQt6
 requirements.txt   # зависимости
 README.md          # этот файл
 ```
+
+<img width="680" height="851" alt="image" src="https://github.com/user-attachments/assets/296c6c9c-5a66-449c-ada9-3382d843196d" />
+<img width="665" height="365" alt="image" src="https://github.com/user-attachments/assets/d6d9fc89-6382-433a-aa86-39bb276bf8ec" />
+
